@@ -1,0 +1,24 @@
+{
+  "name": "ts-pair-sysoevanazarenko",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FrontendCourseMP/ts-pair-sysoevanazarenko.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FrontendCourseMP/ts-pair-sysoevanazarenko/issues"
+  },
+  "homepage": "https://github.com/FrontendCourseMP/ts-pair-sysoevanazarenko#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
