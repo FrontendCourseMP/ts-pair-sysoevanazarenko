@@ -1,4 +1,4 @@
-import { ParentChildPair, Kinship } from './types';
+import { ParentChildPair, Kinship } from './types.js';
 
 export class FamilyTree {
     private parents = new Map<string, string>(); // ребенок -> мать

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Tree TS</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f9; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); max-width: 400px; }
+        input { width: 100%; padding: 8px; margin: 10px 0; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        #result { margin-top: 15px; font-weight: bold; color: #333; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h2>Генеалогическое древо</h2>
+        <p><small>Введите два имени, чтобы узнать их родство</small></p>
+        
+        <label for="person1">Первый человек:</label>
+        <input type="text" id="person1" placeholder="Напр: Анна">
+        
+        <label for="person2">Второй человек:</label>
+        <input type="text" id="person2" placeholder="Напр: Катя">
+        
+        <button id="checkBtn">Установить связь</button>
+        
+        <div id="result">Ожидание ввода...</div>
+    </div>
+
+    <script src="./dist/main.js"></script>
+</body>
+</html>
